@@ -1,0 +1,4 @@
+# Um alvo autorizado por linha: seu repo, sua org, cliente com permissão,
+# ou programa de bug bounty cujo escopo permite esse teste.
+https://github.com/IvyMaiaUx/SEU-REPO.git
+# /caminho/local/de/um/projeto

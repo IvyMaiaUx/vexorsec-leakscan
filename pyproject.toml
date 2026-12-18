@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vexorsec-leakscan"
+version = "1.0.0"
+description = "Scanner defensivo local de segredos vazados, da VexorSec"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Isabelle Maia" }]
+keywords = ["security", "secret-scanning", "devsecops", "vexorsec"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Topic :: Security",
+  "License :: OSI Approved :: MIT License",
+]
+
+[project.scripts]
+leakscan = "scanner:main"
+leakscan-sources = "sources:main"
+
+[project.urls]
+Homepage = "https://vexorsec.com.br"
+
+[tool.setuptools]
+py-modules = ["scanner", "sources"]

@@ -1,0 +1,22 @@
+# Relatórios e estado local: podem conter fingerprints/contexto dos seus scans
+reports/
+.leakscan-state.json
+targets.txt
+
+# Segredos e ambiente
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Python / caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
